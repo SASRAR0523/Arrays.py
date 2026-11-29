@@ -1010,6 +1010,21 @@ for x in sorted(arr):
     if y in s and (y != x or arr.count(x) > 1):
         print(x, y)
         break
+# Design a program that reads an array of N integer values and prints the occurrence of all elements in the array.
+
+n = int(input())
+arr = list(map(int, input().split()))
+
+freq = {}
+
+for i in arr:
+    if i in freq:
+        freq[i] += 1
+    else:
+        freq[i] = 1
+
+for i in freq:
+    print(str(i) + ":" + str(freq[i]))
 
 
 
