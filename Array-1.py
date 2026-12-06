@@ -1026,6 +1026,21 @@ for i in arr:
 for i in freq:
     print(str(i) + ":" + str(freq[i]))
 
+# You are given a 2D array of integers. Your task is to find and print the sum of each row and each column of the array.
+
+
+m, n = map(int, input().split())
+
+a = [list(map(int, input().split())) for _ in range(m)]
+
+print("Row sums:")
+for row in a:
+    print(sum(row))
+
+print("Column sums:")
+for j in range(n):
+    print(sum(a[i][j] for i in range(m)))
+
 
 
 
