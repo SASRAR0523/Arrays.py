@@ -1041,9 +1041,26 @@ print("Column sums:")
 for j in range(n):
     print(sum(a[i][j] for i in range(m)))
 
+# You are given a 2D matrix of integers. Your task is to calculate and print the sum of the outer layer and the sum of the inner layer of the matrix.
+# The outer layer includes the boundary elements (first and last rows, first and last columns). The inner layer includes the elements not
+# part of the outer layer (i.e., those fully surrounded by other elements).
 
+r, c = map(int, input().split())
 
+outer = 0
+inner = 0
 
+for i in range(r):
+    a = list(map(int, input().split()))
+
+    for j in range(c):
+        if i == 0 or i == r-1 or j == 0 or j == c-1:
+            outer += a[j]
+        else:
+            inner += a[j]
+
+print("Outer Layer:", outer)
+print("Inner Layer:", inner)
 
 
 
