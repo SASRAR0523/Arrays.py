@@ -1062,6 +1062,22 @@ for i in range(r):
 print("Outer Layer:", outer)
 print("Inner Layer:", inner)
 
+# Given an array of integers and a target value, find the index values of all pairs in the array whose sum equals the target value.
+
+n = int(input())
+arr = list(map(int, input().split()))
+target = int(input())
+
+found = False
+
+for i in range(n):
+    for j in range(i + 1, n):
+        if arr[i] + arr[j] == target:
+            print(i, j)
+            found = True
+
+if not found:
+    print("No pairs found")
 
 
 
